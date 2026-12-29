@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DesignatorAreaNoThickRoof>Supprimer plafonds épais</DesignatorAreaNoThickRoof>
-  <DesignatorAreaNoThickRoofDesc>Les colons supprimeront les toits dans cette zone (y compris les plafonds rocheux des montagnes).</DesignatorAreaNoThickRoofDesc>
+  <DesignatorAreaNoThickRoof>Étendre la zone sans toit épais</DesignatorAreaNoThickRoof>
+  <DesignatorAreaNoThickRoofDesc>Les colons retireront les toits de cette zone (y compris les plafonds rocheux épais).</DesignatorAreaNoThickRoofDesc>
 </LanguageData>
